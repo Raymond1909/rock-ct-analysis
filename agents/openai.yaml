@@ -1,0 +1,4 @@
+interface:
+  display_name: "岩样 CT 数据分析"
+  short_description: "Inspect and compare rock micro-CT volumes"
+  default_prompt: "用 $rock-ct-analysis 核对这两期岩样 CT 数据，并对比同位裂缝开度。"
