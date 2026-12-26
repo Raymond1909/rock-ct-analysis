@@ -61,3 +61,7 @@ python scripts/measure_profile.py profile.csv --unit um --search -3 3 --left-fla
 ## 技能入口
 
 分析顺序和交付要求见 [SKILL.md](SKILL.md)。
+
+## 许可证
+
+[MITNC-1.1](LICENSE)
